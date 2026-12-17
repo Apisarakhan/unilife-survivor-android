@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Round Background in Luxury Emerald Green (#1B4D3E) -->
+    <path
+        android:fillColor="#1B4D3E"
+        android:pathData="M54,54 m-52,0 a52,52 0 1,0 104,0 a52,52 0 1,0 -104,0" />
+    <!-- University Graduation Cap in Gold (#D4AF37) and Crisp White -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 L18,48 L54,64 L90,48 Z" />
+    <!-- Cap Skull Base -->
+    <path
+        android:fillColor="#E8F5EE"
+        android:pathData="M32,56 L32,72 C32,80 42,86 54,86 C66,86 76,80 76,72 L76,56 L54,64 Z" />
+    <!-- Gold Tassel Cord -->
+    <path
+        android:strokeColor="#D4AF37"
+        android:strokeWidth="3"
+        android:pathData="M78,50 L84,65 L84,74" />
+    <!-- Gold Tassel Ball -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M84,78 A3,3 0 1,1 84,72 A3,3 0 1,1 84,78 Z" />
+</vector>
